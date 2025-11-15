@@ -1,0 +1,23 @@
+###############################################################
+#                    REQUIREMENTS FOR APP                      #
+#  Streamlit Web UI + OCR/Parsing + Chunking + Retrieval + AI  #
+#  Works with: PDF, DOCX, TXT, and local Ollama LLMs           #
+###############################################################
+
+# Web UI framework for building the document-upload interface
+streamlit
+
+# Python client for calling local Ollama models (LLaMA, LLaVA, etc.)
+ollama
+
+# For reading and extracting text from PDF files
+PyPDF2
+
+# For reading and extracting text from Microsoft Word (.docx)
+python-docx
+
+# Used for TF-IDF vectorization and cosine similarity retrieval
+scikit-learn
+
+# Tokenizer library to accurately split text into ~200 token chunks
+tiktoken
